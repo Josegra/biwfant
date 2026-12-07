@@ -1,34 +1,34 @@
 # Biwfant — Historial
 
-_Actualizado: 2026-11-30 22:59 UTC_
+_Actualizado: 2026-12-07 23:27 UTC_
 
 ## Precisión del modelo
 
-- Error medio absoluto (MAE): **2.14 pts** (61 muestras)
-- Acierto de dirección: **72%**
+- Error medio absoluto (MAE): **2.36 pts** (62 muestras)
+- Acierto de dirección: **64%**
 
 ## Clasificación
 
 | Pos | Equipo | Puntos | Valor plantilla |
 |---|---|---|---|
-| 1 | Alvacs FC ⭐️⭐️⭐️ | 583 | €0.0M |
+| 1 | Alvacs FC ⭐️⭐️⭐️ | 636 | €0.0M |
 | 1 | Real Tangana | 35 | €0.0M |
-| 2 | Team Sergi | 579 | €0.0M |
+| 2 | Team Sergi | 630 | €0.0M |
 | 2 | Luis Delgado | 35 | €0.0M |
-| 3 | Ferranismo o Barbarie | 525 | €0.0M |
+| 3 | Ferranismo o Barbarie | 585 | €0.0M |
 | 3 | Joaquin | 34 | €0.0M |
-| 4 | The RequeVar | 523 | €0.0M |
+| 4 | The RequeVar | 566 | €0.0M |
 | 4 | El Humilde JV | 34 | €0.0M |
-| 5 | Gerard Maldini | 517 | €0.0M |
+| 5 | SAN PADRECO | 557 | €0.0M |
 | 5 | Carlitos | 32 | €0.0M |
-| 6 | Al-Javittihad SAD | 504 | €0.0M |
 | 6 | Vampiros United | 32 | €0.0M |
-| 7 | SAN PADRECO | 499 | €0.0M |
+| 6 | Gerard Maldini | 556 | €0.0M |
 | 7 | Sporting Jr | 0 | €0.0M |
 | 7 | Los Mataos | 24 | €0.0M |
+| 7 | Anticorrupción Narcoliga SL | 552 | €0.0M |
+| 8 | Al-Javittihad SAD | 546 | €0.0M |
 | 8 | MIRANDES | 21 | €0.0M |
-| 8 | Anticorrupción Narcoliga SL | 489 | €0.0M |
-| 9 | Lucho Amunike | 470 | €0.0M |
+| 9 | Lucho Amunike | 526 | €0.0M |
 | 9 | Efesé City | 21 | €0.0M |
 | 10 | Fedentino Pérez | 439 | €0.0M |
 | 10 | JorgitoFC | 18 | €0.0M |
